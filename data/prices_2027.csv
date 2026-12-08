@@ -180,3 +180,8 @@ date,grupo,ventana,ida,vuelta,origen,destino,tipo,precio_total,precio_pp,escalas
 2026-12-07,ICN-B,B,2027-04-19,2027-05-03,MAD,ICN,escala,2419,605,1,Air China,15.7,
 2026-12-07,CHN-B,B,2027-04-19,2027-05-03,BCN,PVG,directo,3789,947,0,Air China,12.6,
 2026-12-07,CHN-B,B,2027-04-19,2027-05-03,BCN,PEK,escala,2444,611,1,Turkish Airlines,16.2,
+2026-12-08,TPE-B,B,2027-04-19,2027-05-04,MAD,TPE,escala,2325,581,1,China Eastern,21.3,
+2026-12-08,CHN-B,B,2027-04-19,2027-05-04,BCN,PVG,directo,3667,917,0,Air China,12.6,
+2026-12-08,CHN-B,B,2027-04-19,2027-05-04,BCN,PVG,escala,2378,594,1,Austrian,14.0,
+2026-12-08,CHN-B,B,2027-04-20,2027-05-04,BCN,PVG,directo,3667,917,0,Air China,12.6,
+2026-12-08,CHN-B,B,2027-04-20,2027-05-04,BCN,PEK,escala,2341,585,1,Air France,15.7,
